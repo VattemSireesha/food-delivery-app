@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodExpress - Online Food Delivery</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <h1>Food<span>Express</span></h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#restaurants">Restaurants</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#offers">Offers</a></li>
+            </ul>
+            <div class="nav-buttons">
+                <button class="cart-btn">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </button>
+                <button class="login-btn">Login</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h2>Delicious Food</h2>
+                <h3>Delivered To Your Door</h3>
+                <p>Order from your favorite restaurants and track your delivery in real-time</p>
+                <div class="search-bar">
+                    <input type="text" placeholder="Enter your delivery address">
+                    <button>Find Food</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="restaurants" class="featured-restaurants">
+            <h2>Featured Restaurants</h2>
+            <div class="restaurant-grid">
+                <!-- Restaurant cards will be dynamically added here -->
+            </div>
+        </section>
+
+        <section id="menu" class="popular-dishes">
+            <h2>Popular Dishes</h2>
+            <div class="dishes-grid">
+                <!-- Dish cards will be dynamically added here -->
+            </div>
+        </section>
+
+        <section id="offers" class="special-offers">
+            <h2>Special Offers</h2>
+            <div class="offers-grid">
+                <!-- Offer cards will be dynamically added here -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>FoodExpress</h3>
+                <p>Delivering happiness to your doorstep</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#terms">Terms & Conditions</a></li>
+                    <li><a href="#privacy">Privacy Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact Us</h4>
+                <p>Email: info@foodexpress.com</p>
+                <p>Phone: (555) 123-4567</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 FoodExpress. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <div class="cart-modal" id="cartModal">
+        <!-- Cart content will be dynamically added here -->
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
